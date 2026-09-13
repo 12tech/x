@@ -1,4 +1,4 @@
-# [Jekyll](http://jekyllrb.com/) + [lunr.js](http://lunrjs.com/) = Static websites with powerful full-text search using JavaScript
+# yora
 
 Use [lunr.js](http://lunrjs.com/) to provide simple full-text search, using JavaScript in your browser, for your Jekyll static website.
 
@@ -16,13 +16,13 @@ Choose to install as either a Ruby Gem, or by copying the pre-built plugin file 
 
 #### 1a. Install as a Ruby Gem
 
-1. Install the [jekyll-lunr-js-search](https://rubygems.org/gems/jekyll-lunr-js-search) Ruby Gem.
+1. Install the [yora](https://rubygems.org/gems/yora) Ruby Gem.
 
-        gem install jekyll-lunr-js-search
+        gem install yora
 
 2. Modify your Jekyll `_config.yml` file to include the Gem.
 
-        gems: ['jekyll-lunr-js-search']
+        gems: ['yora']
 
 #### 1b. Install by copying the plugin to your Jekyll site.
 
@@ -40,7 +40,7 @@ Dependencies for the jQuery plugin are as follows.
 * [date.format.js](http://blog.stevenlevithan.com/archives/date-time-format)
 * [URI.js](http://medialize.github.com/URI.js/)
 
-A pre-built version of the jQuery plugin, along with all of the above dependencies, concatenated and minified is available from at [build/search.min.js](https://github.com/slashdotdash/jekyll-lunr-js-search/blob/master/build/search.min.js).
+A pre-built version of the jQuery plugin, along with all of the above dependencies, concatenated and minified is available from at [build/search.min.js](https://github.com/slashdotdash/yora/blob/master/build/search.min.js).
 
 ### 2. Copy the jQuery plugin and add a script reference.
 
