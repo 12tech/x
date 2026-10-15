@@ -1,4 +1,4 @@
-# barebone
+# satellite-comm
 
 Use [lunr.js](http://lunrjs.com/) to provide simple full-text search, using JavaScript in your browser, for your Jekyll static website.
 
